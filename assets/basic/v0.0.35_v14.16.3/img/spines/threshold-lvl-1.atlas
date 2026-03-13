@@ -1,0 +1,20 @@
+threshold-lvl-1.png
+size:394,285
+filter:MipMap,MipMap
+Magenta Solid 1
+bounds:7,7,271,272
+offsets:9,13,289,286
+rotate:90
+Pale Magenta Solid 1
+bounds:286,177,101,101
+offsets:1,1,103,103
+Shape 04
+bounds:286,43,25,25
+offsets:1,1,27,27
+Shape 05
+bounds:318,44,24,25
+offsets:1,1,26,27
+rotate:90
+line
+bounds:286,75,95,80
+rotate:90
